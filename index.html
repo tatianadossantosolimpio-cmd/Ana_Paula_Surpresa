@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Uma surpresa pra Ana Paula 🎉</title>
+
+  <!-- ESSENCIAL para celular -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: "Comic Sans MS", Arial, sans-serif;
+      background: linear-gradient(135deg, #ffd6e8, #fff);
+      margin: 0;
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 40px 25px;
+      border-radius: 20px;
+      text-align: center;
+      max-width: 420px;   /* AQUI aumenta o tamanho */
+      width: 100%;
+      margin: auto;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.18);
+    }
+
+    h2 {
+      color: #ff5c8a;
+      font-size: 26px;
+    }
+
+    h1 {
+      font-size: 30px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.5;
+    }
+
+    button {
+      background-color: #ff5c8a;
+      color: white;
+      border: none;
+      padding: 18px 26px;   /* botão maior */
+      border-radius: 35px;
+      font-size: 18px;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+
+    .mensagem {
+      display: none;
+      margin-top: 25px;
+    }
+
+    img {
+      width: 200px;   /* GIF maior */
+      margin-top: 20px;
+      border-radius: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h2>🚨 Atenção, Ana Paula</h2>
+
+    <p>
+      Ao clicar no botão abaixo, você concorda em:
+      <br>✨ receber parabéns
+      <br>✨ fingir surpresa
+      <br>✨ aceitar que está maravilhosa
+    </p>
+
+    <button onclick="abrirPresente()">
+      🎁 Abrir presente (sem devolução)
+    </button>
+
+    <div class="mensagem" id="mensagem">
+      <h1>🎉 Parabéns, Ana Paula!!! 🎂</h1>
+      <p>
+        Mais um ano de vida desbloqueado com sucesso.<br>
+        Continua incrível.<br>
+        A idade é só um detalhe técnico 😌✨
+      </p>
+
+      <img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif">
+    </div>
+
+    <audio id="som">
+      <source src="https://www.soundjay.com/human/sounds/human-crowd-cheer-01.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+
+  <script>
+    function abrirPresente() {
+      document.getElementById("mensagem").style.display = "block";
+      document.getElementById("som").play();
+    }
+  </script>
+
+</body>
+</html>
+    <audio id="som">
+      <source src="https://www.soundjay.com/human/sounds/human-crowd-cheer-01.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+
+  <script>
+    function abrirPresente() {
+      document.getElementById("mensagem").style.display = "block";
+      document.getElementById("som").play();
+    }
+  </script>
+
+</body>
+</html>
